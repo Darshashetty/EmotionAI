@@ -1,6 +1,8 @@
-opencv-python
-numpy
-tensorflow
-keras
-pandas
 streamlit
+deepface
+fer
+opencv-python-headless
+mtcnn
+pillow
+pandas
+numpy
